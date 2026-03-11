@@ -1,0 +1,392 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.94,0:00:03.45,Default,,0,0,0,,&gt;&gt; âª I USED TO GO
+Dialogue: 0,0:00:03.55,0:00:04.13,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.22,0:00:05.40,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.50,0:00:06.84,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:06.94,0:00:08.28,Default,,0,0,0,,BECAUSE LYON'S MY LAST NAME
+Dialogue: 0,0:00:08.38,0:00:10.30,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY
+Dialogue: 0,0:00:10.39,0:00:11.22,Default,,0,0,0,,MONKEY, MONKEY, MONKEY
+Dialogue: 0,0:00:11.32,0:00:12.73,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY
+Dialogue: 0,0:00:12.82,0:00:13.87,Default,,0,0,0,,MONKEY, MONKEY, MONKEY
+Dialogue: 0,0:00:13.97,0:00:14.71,Default,,0,0,0,,BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.80,0:00:15.31,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.41,0:00:15.99,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:16.08,0:00:16.66,Default,,0,0,0,,A PAIN IN THE-- âª
+Dialogue: 0,0:00:16.75,0:00:17.39,Default,,0,0,0,,&gt;&gt; ADAM!
+Dialogue: 0,0:00:17.49,0:00:18.61,Default,,0,0,0,,&gt;&gt; WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.70,0:00:19.69,Default,,0,0,0,,&gt;&gt; OH. THAT'S OK, THEN.
+Dialogue: 0,0:00:19.79,0:00:21.20,Default,,0,0,0,,&gt;&gt; âª MY GYM PARTNER'S A MONKEY
+Dialogue: 0,0:00:21.29,0:00:22.03,Default,,0,0,0,,MONKEY, MONKEY, MONKEY
+Dialogue: 0,0:00:22.12,0:00:23.59,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY
+Dialogue: 0,0:00:23.69,0:00:24.81,Default,,0,0,0,,MONKEY, MONKEY, MONKEY
+Dialogue: 0,0:00:24.90,0:00:26.37,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY
+Dialogue: 0,0:00:26.47,0:00:27.56,Default,,0,0,0,,MONKEY, MONKEY, MONKEY
+Dialogue: 0,0:00:27.65,0:00:32.00,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY âª
+Dialogue: 0,0:00:32.10,0:00:34.40,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:34.49,0:00:38.37,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:40.89,0:00:41.63,Default,,0,0,0,,&gt;&gt; WE'RE CHEERING, WE'RE
+Dialogue: 0,0:00:41.72,0:00:44.24,Default,,0,0,0,,DANCING, WE MAY ACT PRETTY ODD.
+Dialogue: 0,0:00:44.34,0:00:45.27,Default,,0,0,0,,WELL, STICK IT IN YOUR SOCK,
+Dialogue: 0,0:00:45.36,0:00:46.35,Default,,0,0,0,,SUCKERS, 'CAUSE WE'RE THE
+Dialogue: 0,0:00:46.45,0:00:48.11,Default,,0,0,0,,JUNGLE SQUAD!
+Dialogue: 0,0:00:48.21,0:00:49.90,Default,,0,0,0,,&gt;&gt; DONNA!
+Dialogue: 0,0:00:50.00,0:00:51.02,Default,,0,0,0,,&gt;&gt; INGRID!
+Dialogue: 0,0:00:51.12,0:00:52.72,Default,,0,0,0,,&gt;&gt; JOANIE.
+Dialogue: 0,0:00:52.81,0:00:54.41,Default,,0,0,0,,&gt;&gt; LUPE.
+Dialogue: 0,0:00:54.51,0:00:55.37,Default,,0,0,0,,&gt;&gt; MARGARET.
+Dialogue: 0,0:00:55.46,0:00:57.09,Default,,0,0,0,,&gt;&gt; LATANYA.
+Dialogue: 0,0:00:57.19,0:00:58.89,Default,,0,0,0,,&gt;&gt; DICKIE.
+Dialogue: 0,0:00:58.98,0:01:01.15,Default,,0,0,0,,&gt;&gt; JUNGLE SQUAD, YEAH!
+Dialogue: 0,0:01:01.25,0:01:02.56,Default,,0,0,0,,&gt;&gt; HEY, JUNGLE SQUAD, WHY DON'T
+Dialogue: 0,0:01:02.66,0:01:04.23,Default,,0,0,0,,YOU GO PRACTICE IN A CAVE SO WE
+Dialogue: 0,0:01:04.32,0:01:06.53,Default,,0,0,0,,DON'T HAVE TO WATCH YOU STINK?
+Dialogue: 0,0:01:06.62,0:01:07.64,Default,,0,0,0,,&gt;&gt; COME ON, JAKE, LET'S GO
+Dialogue: 0,0:01:07.74,0:01:09.34,Default,,0,0,0,,BEFORE SOMEONE SEES ME HERE.
+Dialogue: 0,0:01:09.44,0:01:11.77,Default,,0,0,0,,&gt;&gt; HOLD ON, I GOT ONE MORE.
+Dialogue: 0,0:01:11.86,0:01:12.79,Default,,0,0,0,,AND YOU SMELL LIKE MONKEY
+Dialogue: 0,0:01:12.89,0:01:14.87,Default,,0,0,0,,BUTT...
+Dialogue: 0,0:01:14.97,0:01:16.54,Default,,0,0,0,,WHICH STINKS!
+Dialogue: 0,0:01:16.63,0:01:17.88,Default,,0,0,0,,&gt;&gt; WHY DO WE HAVE TO WATCH THEM
+Dialogue: 0,0:01:17.97,0:01:19.98,Default,,0,0,0,,PRACTICE EVERY WEEK IF YOU HATE
+Dialogue: 0,0:01:20.08,0:01:22.70,Default,,0,0,0,,THEM SO MUCH?
+Dialogue: 0,0:01:22.80,0:01:24.14,Default,,0,0,0,,&gt;&gt; I DON'T WANT TO TALK ABOUT
+Dialogue: 0,0:01:24.24,0:01:25.20,Default,,0,0,0,,IT.
+Dialogue: 0,0:01:25.29,0:01:25.90,Default,,0,0,0,,&gt;&gt; WHAT DO YOU MEAN, YOU
+Dialogue: 0,0:01:25.99,0:01:28.77,Default,,0,0,0,,DON'T--OH, YOU'RE STILL MAD
+Dialogue: 0,0:01:28.87,0:01:29.86,Default,,0,0,0,,THAT DICKIE TOOK YOUR SPOT ON
+Dialogue: 0,0:01:29.96,0:01:32.10,Default,,0,0,0,,THE TEAM, HUH?
+Dialogue: 0,0:01:32.20,0:01:33.86,Default,,0,0,0,,&gt;&gt; NO, I'M NOT STILL MAD DICKIE
+Dialogue: 0,0:01:33.95,0:01:36.32,Default,,0,0,0,,TOOK MY SPOT ON THE TEAM.
+Dialogue: 0,0:01:36.42,0:01:37.76,Default,,0,0,0,,IT JUST HURTS ME TO SEE THE FINE
+Dialogue: 0,0:01:37.85,0:01:39.42,Default,,0,0,0,,ART OF CHEERLEADING SLAUGHTERED
+Dialogue: 0,0:01:39.52,0:01:41.89,Default,,0,0,0,,BY THESE AMATEURS!
+Dialogue: 0,0:01:41.98,0:01:43.42,Default,,0,0,0,,&gt;&gt; OH, YEAH.
+Dialogue: 0,0:01:43.51,0:01:44.66,Default,,0,0,0,,BAD CHEERLEADING REALLY GETS
+Dialogue: 0,0:01:44.76,0:01:47.49,Default,,0,0,0,,UNDER MY SKIN, TOO.
+Dialogue: 0,0:01:53.90,0:01:54.89,Default,,0,0,0,,&gt;&gt; WHAT?!
+Dialogue: 0,0:01:54.99,0:01:56.24,Default,,0,0,0,,HE SCREWED UP THE LANDING ON
+Dialogue: 0,0:01:56.33,0:01:57.83,Default,,0,0,0,,THAT LITTLE TRICK?
+Dialogue: 0,0:01:57.93,0:01:59.66,Default,,0,0,0,,YOU STINK, DICKIE!
+Dialogue: 0,0:01:59.75,0:02:01.44,Default,,0,0,0,,&gt;&gt; THANK YOU, THANK YOU.
+Dialogue: 0,0:02:01.54,0:02:02.69,Default,,0,0,0,,AND WE HOPE YOU WILL ALL COME
+Dialogue: 0,0:02:02.79,0:02:04.49,Default,,0,0,0,,OUT TO SUPPORT US THIS WEEKEND
+Dialogue: 0,0:02:04.58,0:02:06.12,Default,,0,0,0,,AT...
+Dialogue: 0,0:02:06.21,0:02:08.26,Default,,0,0,0,,THE EXTREME CHEERLEADING STATE
+Dialogue: 0,0:02:08.35,0:02:09.25,Default,,0,0,0,,FINALS.
+Dialogue: 0,0:02:09.34,0:02:11.29,Default,,0,0,0,,YAY!
+Dialogue: 0,0:02:11.39,0:02:13.12,Default,,0,0,0,,&gt;&gt; OH, YES, DO.
+Dialogue: 0,0:02:13.21,0:02:15.61,Default,,0,0,0,,IT'S ALWAYS A FUN EVENT, OR SO
+Dialogue: 0,0:02:15.71,0:02:16.54,Default,,0,0,0,,I'M TOLD.
+Dialogue: 0,0:02:16.63,0:02:18.23,Default,,0,0,0,,I MYSELF AM CONVENIENTLY OUT OF
+Dialogue: 0,0:02:18.33,0:02:19.80,Default,,0,0,0,,TOWN THIS WEEKEND.
+Dialogue: 0,0:02:19.89,0:02:22.54,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:02:22.64,0:02:24.69,Default,,0,0,0,,OH, HEH HEH, TOO BAD.
+Dialogue: 0,0:02:24.78,0:02:26.35,Default,,0,0,0,,&gt;&gt; NO WORRIES, GOVERNOR, BUT
+Dialogue: 0,0:02:26.45,0:02:27.31,Default,,0,0,0,,HERE'S A LITTLE TASTE OF WHAT
+Dialogue: 0,0:02:27.41,0:02:28.56,Default,,0,0,0,,YOU'LL BE MISSING.
+Dialogue: 0,0:02:28.65,0:02:31.05,Default,,0,0,0,,LADIES, IT'S TIME FOR THE TOWER
+Dialogue: 0,0:02:31.15,0:02:34.99,Default,,0,0,0,,OF ANIMAL POWER!
+Dialogue: 0,0:02:35.08,0:02:38.21,Default,,0,0,0,,&gt;&gt; OH. OH, THAT SOUNDS--
+Dialogue: 0,0:02:38.31,0:02:40.26,Default,,0,0,0,,&gt;&gt; YEAH, RIGHT!
+Dialogue: 0,0:02:40.35,0:02:41.63,Default,,0,0,0,,LIKE THEY'RE GONNA PULL OFF THE
+Dialogue: 0,0:02:41.73,0:02:42.88,Default,,0,0,0,,TOWER!
+Dialogue: 0,0:02:42.97,0:02:44.28,Default,,0,0,0,,THAT'S, LIKE, TOTALLY THE
+Dialogue: 0,0:02:44.38,0:02:47.35,Default,,0,0,0,,HARDEST CHEERLEADING STUNT EVER.
+Dialogue: 0,0:02:47.45,0:02:49.75,Default,,0,0,0,,&gt;&gt; PRETTY CRAZY.
+Dialogue: 0,0:03:04.14,0:03:04.88,Default,,0,0,0,,&gt;&gt; HE'S GOT TO STICK THE
+Dialogue: 0,0:03:04.97,0:03:06.15,Default,,0,0,0,,LANDING, GET CENTERED, THEN
+Dialogue: 0,0:03:06.25,0:03:07.75,Default,,0,0,0,,THROW HIS PELVIS INTO A PERFECT
+Dialogue: 0,0:03:07.84,0:03:09.44,Default,,0,0,0,,92.7 DEGREE ANGLE WITH HIS
+Dialogue: 0,0:03:09.54,0:03:10.72,Default,,0,0,0,,SPINE OR ELSE...
+Dialogue: 0,0:03:10.82,0:03:11.94,Default,,0,0,0,,[WHISTLING]
+Dialogue: 0,0:03:12.03,0:03:13.63,Default,,0,0,0,,[IMITATING CRASH SOUND]
+Dialogue: 0,0:03:13.73,0:03:14.69,Default,,0,0,0,,OH, WHY DIDN'T WE LISTEN TO
+Dialogue: 0,0:03:14.78,0:03:16.03,Default,,0,0,0,,JAKE?
+Dialogue: 0,0:03:16.13,0:03:16.93,Default,,0,0,0,,IF ONLY WE HADN'T KICKED HIM OFF
+Dialogue: 0,0:03:17.02,0:03:18.17,Default,,0,0,0,,THE TEAM, WE WOULDN'T BE IN
+Dialogue: 0,0:03:18.27,0:03:19.74,Default,,0,0,0,,THIS SITUATION.
+Dialogue: 0,0:03:19.83,0:03:20.73,Default,,0,0,0,,AND OUR PERFECT CHEERLEADER
+Dialogue: 0,0:03:20.82,0:03:22.00,Default,,0,0,0,,FACES WOULDN'T BE HORRIBLY
+Dialogue: 0,0:03:22.10,0:03:23.48,Default,,0,0,0,,DISFIGURED.
+Dialogue: 0,0:03:23.57,0:03:24.95,Default,,0,0,0,,BOO HOO HOO HOO!
+Dialogue: 0,0:03:25.04,0:03:26.57,Default,,0,0,0,,BOO HOO HOO HOO!
+Dialogue: 0,0:03:26.67,0:03:27.76,Default,,0,0,0,,IT'S ALL RIGHT, HONEY.
+Dialogue: 0,0:03:27.86,0:03:28.79,Default,,0,0,0,,I KNOW, I PROMISED MYSELF I
+Dialogue: 0,0:03:28.88,0:03:31.79,Default,,0,0,0,,WOULDN'T CRY.
+Dialogue: 0,0:03:31.88,0:03:33.26,Default,,0,0,0,,&gt;&gt; GOOD SHOW, DICKIE.
+Dialogue: 0,0:03:33.36,0:03:34.86,Default,,0,0,0,,NOW, JUST THROW YOUR PELVIS INTO
+Dialogue: 0,0:03:34.95,0:03:36.55,Default,,0,0,0,,A 90-DEGREE ANGLE, GIVE OR TAKE
+Dialogue: 0,0:03:36.65,0:03:39.91,Default,,0,0,0,,A FEW DEGREES.
+Dialogue: 0,0:03:40.00,0:03:40.72,Default,,0,0,0,,AAAH!
+Dialogue: 0,0:03:45.31,0:03:47.49,Default,,0,0,0,,&gt;&gt; DICKIE, ARE YOU OK?
+Dialogue: 0,0:03:47.58,0:03:49.12,Default,,0,0,0,,&gt;&gt; YES, I BELIEVE EVERYTHING'S
+Dialogue: 0,0:03:49.21,0:03:51.07,Default,,0,0,0,,CHEERIO, THOUGH MY ARM SEEMS TO
+Dialogue: 0,0:03:51.23,0:03:52.83,Default,,0,0,0,,BE TWITCHING A BIT, AND I DON'T
+Dialogue: 0,0:03:52.92,0:03:54.04,Default,,0,0,0,,REMEMBER EVER SEEING MY LEG
+Dialogue: 0,0:03:54.13,0:03:55.99,Default,,0,0,0,,BEND AT QUITE THAT ANGLE.
+Dialogue: 0,0:03:56.08,0:03:57.42,Default,,0,0,0,,I BELIEVE I'LL BE ALL RIGHT IN
+Dialogue: 0,0:03:57.52,0:03:58.83,Default,,0,0,0,,THE MORNING, DEAR.
+Dialogue: 0,0:03:58.93,0:04:01.78,Default,,0,0,0,,AAH. AAH. AAH!
+Dialogue: 0,0:04:01.87,0:04:03.41,Default,,0,0,0,,BUT TOODLES FOR NOW.
+Dialogue: 0,0:04:03.50,0:04:05.93,Default,,0,0,0,,AAH! AAH! AAH!
+Dialogue: 0,0:04:06.03,0:04:06.70,Default,,0,0,0,,[CAR STARTS]
+Dialogue: 0,0:04:06.79,0:04:08.01,Default,,0,0,0,,&gt;&gt; WE'LL BE THINKING ABOUT YOU,
+Dialogue: 0,0:04:08.10,0:04:09.00,Default,,0,0,0,,DICKIE!
+Dialogue: 0,0:04:09.10,0:04:09.87,Default,,0,0,0,,[SIREN]
+Dialogue: 0,0:04:09.96,0:04:10.54,Default,,0,0,0,,GREAT.
+Dialogue: 0,0:04:10.63,0:04:11.33,Default,,0,0,0,,WHAT ARE WE GONNA DO WITHOUT
+Dialogue: 0,0:04:11.43,0:04:12.29,Default,,0,0,0,,THAT LITTLE TWERP?
+Dialogue: 0,0:04:12.39,0:04:13.19,Default,,0,0,0,,WE CAN'T POSSIBLY GO TO THE
+Dialogue: 0,0:04:13.28,0:04:14.94,Default,,0,0,0,,STATE FINALS WITHOUT HIM!
+Dialogue: 0,0:04:15.04,0:04:16.54,Default,,0,0,0,,&gt;&gt; IS DICKIE THAT GOOD?
+Dialogue: 0,0:04:16.64,0:04:17.57,Default,,0,0,0,,&gt;&gt; NO, BUT THE RULES SAY YOU
+Dialogue: 0,0:04:17.66,0:04:19.16,Default,,0,0,0,,HAVE TO HAVE AT LEAST ONE BOY
+Dialogue: 0,0:04:19.26,0:04:20.38,Default,,0,0,0,,ON THE TEAM.
+Dialogue: 0,0:04:20.48,0:04:22.43,Default,,0,0,0,,&gt;&gt; SI. IT'S SOME STUPID EQUAL
+Dialogue: 0,0:04:22.52,0:04:23.93,Default,,0,0,0,,RIGHTS THING.
+Dialogue: 0,0:04:24.02,0:04:25.62,Default,,0,0,0,,&gt;&gt; WELL, WHAT ABOUT JAKE?
+Dialogue: 0,0:04:25.72,0:04:27.70,Default,,0,0,0,,HE'S A GUY.
+Dialogue: 0,0:04:27.80,0:04:29.14,Default,,0,0,0,,&gt;&gt; ARE YOU KIDDING ME?
+Dialogue: 0,0:04:29.23,0:04:30.64,Default,,0,0,0,,DO YOU WANT US TO DIE FROM
+Dialogue: 0,0:04:30.74,0:04:32.02,Default,,0,0,0,,EMBARRASSMENT?
+Dialogue: 0,0:04:32.11,0:04:32.91,Default,,0,0,0,,&gt;&gt; WHAT?
+Dialogue: 0,0:04:33.01,0:04:34.42,Default,,0,0,0,,HE COULDN'T BE THAT BAD.
+Dialogue: 0,0:04:34.51,0:04:35.25,Default,,0,0,0,,&gt;&gt; BAD?
+Dialogue: 0,0:04:35.34,0:04:36.27,Default,,0,0,0,,NO, JAKE'S, LIKE, ONE OF THE
+Dialogue: 0,0:04:36.36,0:04:38.25,Default,,0,0,0,,BEST CHEERLEADERS IN THE STATE.
+Dialogue: 0,0:04:38.35,0:04:40.81,Default,,0,0,0,,HE'S JUST...HMM...HOW
+Dialogue: 0,0:04:40.90,0:04:42.63,Default,,0,0,0,,SHOULD I SAY THIS?
+Dialogue: 0,0:04:42.73,0:04:45.19,Default,,0,0,0,,&gt;&gt; HE'S JUST SO DANG UGLY!
+Dialogue: 0,0:04:45.28,0:04:46.62,Default,,0,0,0,,&gt;&gt; GUESS YOU GOT ME ON THAT ONE.
+Dialogue: 0,0:04:46.72,0:04:47.61,Default,,0,0,0,,COULDN'T YOU JUST PUT A BAG OVER
+Dialogue: 0,0:04:47.71,0:04:48.61,Default,,0,0,0,,HIS HEAD?
+Dialogue: 0,0:04:48.77,0:04:50.15,Default,,0,0,0,,&gt;&gt; WE TRIED, BUT APPARENTLY
+Dialogue: 0,0:04:50.24,0:04:52.38,Default,,0,0,0,,THAT'S AGAINST THE RULES, TOO.
+Dialogue: 0,0:04:52.48,0:04:53.44,Default,,0,0,0,,NOW WHERE CAN WE FIND SOME GUY
+Dialogue: 0,0:04:53.53,0:04:55.26,Default,,0,0,0,,TO TAKE DICKIE'S PLACE?
+Dialogue: 0,0:04:55.35,0:04:56.25,Default,,0,0,0,,&gt;&gt; WE'LL HAVE TO FIND SOMEONE
+Dialogue: 0,0:04:56.34,0:04:57.30,Default,,0,0,0,,KIND OF SCRAWNY SO WE DON'T
+Dialogue: 0,0:04:57.40,0:04:58.39,Default,,0,0,0,,STRAIN OURSELVES TRYING TO LIFT
+Dialogue: 0,0:04:58.49,0:04:59.51,Default,,0,0,0,,HIM.
+Dialogue: 0,0:04:59.60,0:05:00.59,Default,,0,0,0,,&gt;&gt; AND HE'LL HAVE TO LOOK SUPER
+Dialogue: 0,0:05:00.69,0:05:04.11,Default,,0,0,0,,CUTE IN THIS LITTLE SWEATER.
+Dialogue: 0,0:05:04.21,0:05:07.66,Default,,0,0,0,,&gt;&gt; MM-HMM.
+Dialogue: 0,0:05:07.76,0:05:08.82,Default,,0,0,0,,&gt;&gt; WELL...GOOD
+Dialogue: 0,0:05:08.91,0:05:09.77,Default,,0,0,0,,LUCK FINDING SOMEONE!
+Dialogue: 0,0:05:09.87,0:05:11.44,Default,,0,0,0,,AAH!
+Dialogue: 0,0:05:11.53,0:05:14.12,Default,,0,0,0,,&gt;&gt; DON'T LET HIM GET AWAY!
+Dialogue: 0,0:05:14.21,0:05:15.78,Default,,0,0,0,,&gt;&gt; WELCOME TO THE EXTREME
+Dialogue: 0,0:05:15.88,0:05:18.12,Default,,0,0,0,,CHEERLEADING STATE FINALS!
+Dialogue: 0,0:05:18.21,0:05:19.65,Default,,0,0,0,,AND HERE COMES THE CHARLES
+Dialogue: 0,0:05:19.74,0:05:22.07,Default,,0,0,0,,DARWIN MIDDLE SCHOOL JUNGLE
+Dialogue: 0,0:05:22.17,0:05:23.99,Default,,0,0,0,,SQUAD.
+Dialogue: 0,0:05:24.09,0:05:24.76,Default,,0,0,0,,&gt;&gt; DONNA.
+Dialogue: 0,0:05:24.86,0:05:26.52,Default,,0,0,0,,&gt;&gt; INGRID.
+Dialogue: 0,0:05:26.62,0:05:27.84,Default,,0,0,0,,&gt;&gt; LUPE.
+Dialogue: 0,0:05:27.93,0:05:28.83,Default,,0,0,0,,&gt;&gt; JOANIE.
+Dialogue: 0,0:05:28.92,0:05:29.94,Default,,0,0,0,,&gt;&gt; MARGARET.
+Dialogue: 0,0:05:30.04,0:05:31.99,Default,,0,0,0,,&gt;&gt; LATANYA.
+Dialogue: 0,0:05:32.08,0:05:34.64,Default,,0,0,0,,&gt;&gt; NOW, GO NOW!
+Dialogue: 0,0:05:34.74,0:05:37.62,Default,,0,0,0,,&gt;&gt; ADAM.
+Dialogue: 0,0:05:37.71,0:05:39.41,Default,,0,0,0,,&gt;&gt; SAY IT LIKE YOU MEAN IT!
+Dialogue: 0,0:05:39.50,0:05:42.06,Default,,0,0,0,,&gt;&gt; BUT I DON'T MEAN IT.
+Dialogue: 0,0:05:42.15,0:05:44.23,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:05:44.33,0:05:45.29,Default,,0,0,0,,&gt;&gt; WELL, YOU BETTER DANCE LIKE
+Dialogue: 0,0:05:45.38,0:05:46.85,Default,,0,0,0,,YOU MEAN IT!
+Dialogue: 0,0:05:46.95,0:05:48.61,Default,,0,0,0,,&gt;&gt; THE JUNGLE SQUAD IS HERE,
+Dialogue: 0,0:05:48.71,0:05:50.66,Default,,0,0,0,,WE'LL BEAT YOU BY A MILE,
+Dialogue: 0,0:05:50.75,0:05:51.87,Default,,0,0,0,,'CAUSE WE'RE THE ONLY SQUAD THAT
+Dialogue: 0,0:05:51.97,0:05:54.94,Default,,0,0,0,,KICKS IT ANIMAL STYLE!
+Dialogue: 0,0:05:55.04,0:05:56.29,Default,,0,0,0,,&gt;&gt; WHAT'S THIS?
+Dialogue: 0,0:05:56.38,0:05:57.72,Default,,0,0,0,,LOOKS LIKE THEY'RE SETTING UP
+Dialogue: 0,0:05:57.82,0:05:59.87,Default,,0,0,0,,FOR THEIR NEXT FORMATION.
+Dialogue: 0,0:05:59.96,0:06:02.39,Default,,0,0,0,,LOOKING GOOD.
+Dialogue: 0,0:06:02.49,0:06:03.80,Default,,0,0,0,,YOU HAVE TO GIVE THESE GIRLS
+Dialogue: 0,0:06:03.89,0:06:05.17,Default,,0,0,0,,CREDIT FOR REALLY TAKING
+Dialogue: 0,0:06:05.27,0:06:07.70,Default,,0,0,0,,ADVANTAGE OF THEIR BOY TEAMMATE.
+Dialogue: 0,0:06:07.79,0:06:10.00,Default,,0,0,0,,OFF THE BACKBOARD AND THROUGH
+Dialogue: 0,0:06:10.09,0:06:12.36,Default,,0,0,0,,THE LOOP!
+Dialogue: 0,0:06:12.46,0:06:13.61,Default,,0,0,0,,&gt;&gt; ADAM, I DIDN'T KNOW YOU
+Dialogue: 0,0:06:13.71,0:06:15.05,Default,,0,0,0,,CHEER.
+Dialogue: 0,0:06:15.15,0:06:16.62,Default,,0,0,0,,&gt;&gt; I'M KIND OF NEW AT IT.
+Dialogue: 0,0:06:16.71,0:06:18.15,Default,,0,0,0,,&gt;&gt; WOW, THAT'S REALLY NEAT THAT
+Dialogue: 0,0:06:18.25,0:06:20.07,Default,,0,0,0,,YOU LIKE TO TRY NEW THINGS.
+Dialogue: 0,0:06:20.16,0:06:21.28,Default,,0,0,0,,&gt;&gt; TO TELL YOU THE TRUTH, I'D
+Dialogue: 0,0:06:21.38,0:06:23.01,Default,,0,0,0,,JUST LIKE THIS DAY TO BE OVER.
+Dialogue: 0,0:06:23.11,0:06:25.41,Default,,0,0,0,,&gt;&gt; OH, IT'S ABOUT TO BE, FOR YOU
+Dialogue: 0,0:06:25.50,0:06:27.83,Default,,0,0,0,,AND YOUR BUNGLE SQUAD!
+Dialogue: 0,0:06:27.93,0:06:28.95,Default,,0,0,0,,&gt;&gt; JAKE?
+Dialogue: 0,0:06:29.05,0:06:29.72,Default,,0,0,0,,&gt;&gt; TALKING WITH THE ENEMY,
+Dialogue: 0,0:06:29.82,0:06:30.75,Default,,0,0,0,,CARRIE?
+Dialogue: 0,0:06:30.84,0:06:32.41,Default,,0,0,0,,&gt;&gt; SORRY, JACKIE.
+Dialogue: 0,0:06:32.50,0:06:33.52,Default,,0,0,0,,&gt;&gt; NEXT TIME I CATCH YOU, YOU'RE
+Dialogue: 0,0:06:33.62,0:06:35.51,Default,,0,0,0,,OFF THE SQUAD!
+Dialogue: 0,0:06:35.61,0:06:36.51,Default,,0,0,0,,&gt;&gt; JACKIE?
+Dialogue: 0,0:06:36.60,0:06:38.26,Default,,0,0,0,,&gt;&gt; OUR NEW TEAM LEADER.
+Dialogue: 0,0:06:38.35,0:06:39.25,Default,,0,0,0,,SHE JUST TRANSFERRED FROM
+Dialogue: 0,0:06:39.35,0:06:40.47,Default,,0,0,0,,ANOTHER SCHOOL.
+Dialogue: 0,0:06:40.56,0:06:43.98,Default,,0,0,0,,&gt;&gt; OH, DID SHE?
+Dialogue: 0,0:06:44.08,0:06:46.29,Default,,0,0,0,,&gt;&gt; NEXT UP, IT'S THE CHESTER
+Dialogue: 0,0:06:46.38,0:06:50.19,Default,,0,0,0,,ARTHUR PEPPY PEP GIRLS...
+Dialogue: 0,0:06:50.28,0:06:51.24,Default,,0,0,0,,AND BOY.
+Dialogue: 0,0:06:51.33,0:06:53.35,Default,,0,0,0,,&gt;&gt; HOT SAUCE, HOT SAUCE.
+Dialogue: 0,0:06:53.44,0:06:54.59,Default,,0,0,0,,&gt;&gt; DOESN'T THAT JACKIE GIRL LOOK
+Dialogue: 0,0:06:54.69,0:06:56.55,Default,,0,0,0,,KIND OF FAMILIAR?
+Dialogue: 0,0:06:56.64,0:06:57.15,Default,,0,0,0,,&gt;&gt; NO.
+Dialogue: 0,0:06:57.25,0:06:57.92,Default,,0,0,0,,&gt;&gt; UH-UH.
+Dialogue: 0,0:06:58.01,0:06:58.87,Default,,0,0,0,,&gt;&gt; WHAT DO YOU MEAN?
+Dialogue: 0,0:06:58.97,0:06:59.80,Default,,0,0,0,,&gt;&gt; I'VE NEVER SEEN THAT GIRL
+Dialogue: 0,0:06:59.90,0:07:00.67,Default,,0,0,0,,BEFORE.
+Dialogue: 0,0:07:00.76,0:07:01.72,Default,,0,0,0,,&gt;&gt; OH, COME ON.
+Dialogue: 0,0:07:01.82,0:07:02.84,Default,,0,0,0,,THAT SQUAT, STUBBY LITTLE
+Dialogue: 0,0:07:02.94,0:07:04.99,Default,,0,0,0,,BODY...
+Dialogue: 0,0:07:05.08,0:07:08.08,Default,,0,0,0,,THOSE LONG, GANGLY ARMS...
+Dialogue: 0,0:07:08.18,0:07:10.35,Default,,0,0,0,,THOSE HIDEOUSLY AWFUL TEETH.
+Dialogue: 0,0:07:10.45,0:07:11.92,Default,,0,0,0,,&gt;&gt; ADAM, YOU SHOULDN'T SAY SUCH
+Dialogue: 0,0:07:12.02,0:07:14.03,Default,,0,0,0,,MEAN THINGS ABOUT THAT GIRL.
+Dialogue: 0,0:07:14.13,0:07:15.73,Default,,0,0,0,,&gt;&gt; SHE'S NOT A GIRL.
+Dialogue: 0,0:07:15.82,0:07:16.81,Default,,0,0,0,,THAT'S JAKE.
+Dialogue: 0,0:07:16.91,0:07:18.48,Default,,0,0,0,,&gt;&gt; [GASPS]
+Dialogue: 0,0:07:18.57,0:07:21.13,Default,,0,0,0,,&gt;&gt; ADAM LYON, THAT WAS MEAN!
+Dialogue: 0,0:07:21.22,0:07:22.56,Default,,0,0,0,,&gt;&gt; THAT GIRL'S NOT HALF AS UGLY
+Dialogue: 0,0:07:22.66,0:07:23.81,Default,,0,0,0,,AS JAKE!
+Dialogue: 0,0:07:23.91,0:07:26.21,Default,,0,0,0,,&gt;&gt; OH, MY GOODNESS.
+Dialogue: 0,0:07:26.31,0:07:28.32,Default,,0,0,0,,IN ALL MY YEARS OF NARRATING
+Dialogue: 0,0:07:28.42,0:07:30.66,Default,,0,0,0,,CHEER EVENTS, I HAVE NEVER SEEN
+Dialogue: 0,0:07:30.75,0:07:32.76,Default,,0,0,0,,ANYTHING QUITE LIKE THIS.
+Dialogue: 0,0:07:32.86,0:07:35.00,Default,,0,0,0,,&gt;&gt; THAT'S OUR ROUTINE!
+Dialogue: 0,0:07:35.10,0:07:36.76,Default,,0,0,0,,&gt;&gt; THEY STOLE IT!
+Dialogue: 0,0:07:36.86,0:07:38.84,Default,,0,0,0,,&gt;&gt; DUH, BECAUSE THAT'S JAKE UP
+Dialogue: 0,0:07:38.93,0:07:40.62,Default,,0,0,0,,THERE.
+Dialogue: 0,0:07:40.72,0:07:42.48,Default,,0,0,0,,&gt;&gt; HMM.
+Dialogue: 0,0:07:42.58,0:07:44.82,Default,,0,0,0,,&gt;&gt; OH, COME ON!
+Dialogue: 0,0:07:44.91,0:07:46.61,Default,,0,0,0,,JACKIE, JAKE.
+Dialogue: 0,0:07:46.70,0:07:47.56,Default,,0,0,0,,HE CAN'T EVEN MAKE UP A GOOD
+Dialogue: 0,0:07:47.66,0:07:48.43,Default,,0,0,0,,NAME!
+Dialogue: 0,0:07:48.52,0:07:49.35,Default,,0,0,0,,HE'S MAD AT YOU FOR KICKING HIM
+Dialogue: 0,0:07:49.45,0:07:50.79,Default,,0,0,0,,OFF THE TEAM.
+Dialogue: 0,0:07:50.89,0:07:53.29,Default,,0,0,0,,&gt;&gt; I DON'T KNOW.
+Dialogue: 0,0:07:53.38,0:07:54.21,Default,,0,0,0,,&gt;&gt; AND NOW HE'S TRYING TO GET
+Dialogue: 0,0:07:54.31,0:07:55.78,Default,,0,0,0,,REVENGE BY WINNING THIS CONTEST
+Dialogue: 0,0:07:55.88,0:07:56.74,Default,,0,0,0,,AND PROVING THAT HE'S A BETTER
+Dialogue: 0,0:07:56.84,0:07:58.98,Default,,0,0,0,,CHEERLEADER THAN YOU GUYS.
+Dialogue: 0,0:07:59.07,0:08:00.29,Default,,0,0,0,,&gt;&gt; I DON'T KNOW, ADAM.
+Dialogue: 0,0:08:00.38,0:08:01.60,Default,,0,0,0,,THAT GIRL'S JUST NOT UGLY ENOUGH
+Dialogue: 0,0:08:01.70,0:08:02.82,Default,,0,0,0,,TO BE JAKE.
+Dialogue: 0,0:08:02.91,0:08:03.65,Default,,0,0,0,,&gt;&gt; AGH!
+Dialogue: 0,0:08:03.74,0:08:07.61,Default,,0,0,0,,FINE, WATCH THIS.
+Dialogue: 0,0:08:07.70,0:08:08.34,Default,,0,0,0,,[ALL TALKING AT ONCE]
+Dialogue: 0,0:08:08.44,0:08:10.13,Default,,0,0,0,,ALL RIGHT, THE SHOW'S OVER.
+Dialogue: 0,0:08:10.23,0:08:11.61,Default,,0,0,0,,TAKE THE WIG OFF!
+Dialogue: 0,0:08:11.70,0:08:13.40,Default,,0,0,0,,&gt;&gt; WIG?!
+Dialogue: 0,0:08:13.49,0:08:14.99,Default,,0,0,0,,&gt;&gt; ADAM LYON, THAT WAS VERY
+Dialogue: 0,0:08:15.09,0:08:15.95,Default,,0,0,0,,RUDE!
+Dialogue: 0,0:08:16.05,0:08:18.06,Default,,0,0,0,,YOU APOLOGIZE TO HER RIGHT NOW!
+Dialogue: 0,0:08:18.16,0:08:19.47,Default,,0,0,0,,&gt;&gt; WAIT, NO, CARRIE, YOU DON'T
+Dialogue: 0,0:08:19.56,0:08:20.49,Default,,0,0,0,,UNDERSTAND.
+Dialogue: 0,0:08:20.59,0:08:21.61,Default,,0,0,0,,SHE'S NOT REALLY A GIRL.
+Dialogue: 0,0:08:21.71,0:08:22.67,Default,,0,0,0,,SHE'S A MONKEY.
+Dialogue: 0,0:08:22.76,0:08:23.72,Default,,0,0,0,,I MEAN, HE'S A MONKEY, DRESSED
+Dialogue: 0,0:08:23.82,0:08:25.71,Default,,0,0,0,,UP LIKE A GIRL.
+Dialogue: 0,0:08:25.80,0:08:27.72,Default,,0,0,0,,&gt;&gt; SOUNDS LIKE YOU'RE CALLING ME
+Dialogue: 0,0:08:27.81,0:08:28.61,Default,,0,0,0,,OUT!
+Dialogue: 0,0:08:28.71,0:08:30.15,Default,,0,0,0,,&gt;&gt; OOH, LOOKS LIKE THAT BOY
+Dialogue: 0,0:08:30.24,0:08:31.71,Default,,0,0,0,,CHEERLEADER FROM CHARLES DARWIN
+Dialogue: 0,0:08:31.81,0:08:32.93,Default,,0,0,0,,MIDDLE SCHOOL HAS ISSUED A
+Dialogue: 0,0:08:33.02,0:08:35.45,Default,,0,0,0,,ONE-ON-ONE EXTREME CHEER
+Dialogue: 0,0:08:35.55,0:08:36.83,Default,,0,0,0,,CHALLENGE TO THE LEADER OF THE
+Dialogue: 0,0:08:36.92,0:08:38.93,Default,,0,0,0,,RIVAL SQUAD.
+Dialogue: 0,0:08:39.03,0:08:39.70,Default,,0,0,0,,&gt;&gt; WHAT?
+Dialogue: 0,0:08:39.80,0:08:40.86,Default,,0,0,0,,NO, I DIDN'T!
+Dialogue: 0,0:08:40.95,0:08:42.87,Default,,0,0,0,,&gt;&gt; OH, YES, YOU DID!
+Dialogue: 0,0:08:42.97,0:08:43.93,Default,,0,0,0,,AND I HOPE YOU BROUGHT IT,
+Dialogue: 0,0:08:44.02,0:08:45.20,Default,,0,0,0,,CHEER-BOY!
+Dialogue: 0,0:08:45.30,0:08:47.70,Default,,0,0,0,,&gt;&gt; OH, I BROUGHT IT, ALL RIGHT.
+Dialogue: 0,0:08:47.79,0:08:48.49,Default,,0,0,0,,WAIT A SECOND.
+Dialogue: 0,0:08:48.59,0:08:50.70,Default,,0,0,0,,WHAT DOES THAT MEAN?
+Dialogue: 0,0:08:50.80,0:08:51.47,Default,,0,0,0,,&gt;&gt; âª LET YOURSELF GO âª
+Dialogue: 0,0:08:51.57,0:08:53.14,Default,,0,0,0,,&gt;&gt; IT MEANS WE GO TOE-TO-TOE,
+Dialogue: 0,0:08:53.23,0:08:54.13,Default,,0,0,0,,MOVE FOR MOVE.
+Dialogue: 0,0:08:54.22,0:08:55.76,Default,,0,0,0,,FIRST ONE WHO DOESN'T BRING IT
+Dialogue: 0,0:08:55.85,0:08:57.07,Default,,0,0,0,,IS THE LOSER.
+Dialogue: 0,0:08:57.16,0:08:58.09,Default,,0,0,0,,&gt;&gt; WHAT?
+Dialogue: 0,0:08:58.18,0:08:59.08,Default,,0,0,0,,I HAVE TO DANCE?
+Dialogue: 0,0:08:59.17,0:09:00.58,Default,,0,0,0,,&gt;&gt; OH, YEAH!
+Dialogue: 0,0:09:00.68,0:09:02.57,Default,,0,0,0,,&gt;&gt; SERVE IT UP, BIG BOY.
+Dialogue: 0,0:09:02.66,0:09:05.54,Default,,0,0,0,,&gt;&gt; I CAN'T DANCE!
+Dialogue: 0,0:09:05.63,0:09:06.88,Default,,0,0,0,,WHAT THE...
+Dialogue: 0,0:09:06.97,0:09:10.71,Default,,0,0,0,,THE MUSIC FLOWING THROUGH ME...
+Dialogue: 0,0:09:10.81,0:09:12.25,Default,,0,0,0,,MY BODY...
+Dialogue: 0,0:09:12.34,0:09:14.80,Default,,0,0,0,,LIKE LIVING POETRY...
+Dialogue: 0,0:09:14.90,0:09:17.92,Default,,0,0,0,,AND IT FEELS SO GOOD!
+Dialogue: 0,0:09:25.20,0:09:28.91,Default,,0,0,0,,&gt;&gt; [CHEERING]
+Dialogue: 0,0:09:29.00,0:09:31.21,Default,,0,0,0,,YOU GOT SERVED!
+Dialogue: 0,0:09:31.30,0:09:32.32,Default,,0,0,0,,&gt;&gt; YOU HAVE TO TEACH ME YOUR
+Dialogue: 0,0:09:32.42,0:09:33.95,Default,,0,0,0,,AWESOME MOVES, ADAM!
+Dialogue: 0,0:09:34.05,0:09:35.49,Default,,0,0,0,,&gt;&gt; YEAH, ADAM, YOU ARE SO FULL
+Dialogue: 0,0:09:35.59,0:09:37.16,Default,,0,0,0,,OF SURPRISES.
+Dialogue: 0,0:09:37.25,0:09:38.43,Default,,0,0,0,,&gt;&gt; THANKS, CARRIE.
+Dialogue: 0,0:09:38.53,0:09:40.38,Default,,0,0,0,,I KIND OF SURPRISED MYSELF.
+Dialogue: 0,0:09:40.48,0:09:43.52,Default,,0,0,0,,AND I'VE GOT ONE MORE SURPRISE
+Dialogue: 0,0:09:43.61,0:09:44.95,Default,,0,0,0,,TO REVEAL.
+Dialogue: 0,0:09:45.05,0:09:46.71,Default,,0,0,0,,ALL RIGHT, JAKE, THIS TIME THE
+Dialogue: 0,0:09:46.81,0:09:47.74,Default,,0,0,0,,WIG COMES OFF.
+Dialogue: 0,0:09:47.83,0:09:49.17,Default,,0,0,0,,&gt;&gt; OWW!
+Dialogue: 0,0:09:49.27,0:09:50.36,Default,,0,0,0,,&gt;&gt; COME ON, JAKE, YOU'RE
+Dialogue: 0,0:09:50.45,0:09:52.11,Default,,0,0,0,,UNCONVINCING AS A GIRL.
+Dialogue: 0,0:09:52.21,0:09:52.88,Default,,0,0,0,,ADMIT IT!
+Dialogue: 0,0:09:52.98,0:09:54.39,Default,,0,0,0,,&gt;&gt; OK, I ADMIT IT, I'M
+Dialogue: 0,0:09:54.48,0:09:57.79,Default,,0,0,0,,UNCONVINCING AS A GIRL.
+Dialogue: 0,0:09:59.53,0:10:00.75,Default,,0,0,0,,&gt;&gt; YOU MEAN YOU DIDN'T DRESS UP
+Dialogue: 0,0:10:00.84,0:10:01.90,Default,,0,0,0,,LIKE A GIRL AND JOIN THE RIVAL
+Dialogue: 0,0:10:01.99,0:10:03.17,Default,,0,0,0,,TEAM TO GET REVENGE FOR BEING
+Dialogue: 0,0:10:03.27,0:10:04.65,Default,,0,0,0,,CUT FROM THE JUNGLE SQUAD?
+Dialogue: 0,0:10:04.74,0:10:06.18,Default,,0,0,0,,&gt;&gt; ARE YOU KIDDING?
+Dialogue: 0,0:10:06.27,0:10:07.52,Default,,0,0,0,,I'D NEVER GO TO THOSE LENGTHS
+Dialogue: 0,0:10:07.62,0:10:08.87,Default,,0,0,0,,FOR SOME GIRLIE SPORT LIKE
+Dialogue: 0,0:10:08.96,0:10:10.30,Default,,0,0,0,,CHEERLEADING!
+Dialogue: 0,0:10:10.40,0:10:11.52,Default,,0,0,0,,I HAVE TO SAY, THOUGH--YOU, MY
+Dialogue: 0,0:10:11.61,0:10:13.50,Default,,0,0,0,,FRIEND, ARE A NATURAL.
+Dialogue: 0,0:10:13.59,0:10:14.36,Default,,0,0,0,,&gt;&gt; YOU THINK SO?
+Dialogue: 0,0:10:14.46,0:10:15.26,Default,,0,0,0,,THANKS.
+Dialogue: 0,0:10:15.35,0:10:16.85,Default,,0,0,0,,I DIDN'T KNOW I HAD IT IN ME.
+Dialogue: 0,0:10:16.95,0:10:19.44,Default,,0,0,0,,&gt;&gt; AHEM!
+Dialogue: 0,0:10:19.54,0:10:20.57,Default,,0,0,0,,&gt;&gt; MY MISTAKE.
+Dialogue: 0,0:10:20.66,0:10:22.99,Default,,0,0,0,,NO HARD FEELINGS, EH, JACKIE?
+Dialogue: 0,0:10:23.09,0:10:24.31,Default,,0,0,0,,&gt;&gt; FOR ME, NO.
+Dialogue: 0,0:10:24.40,0:10:27.98,Default,,0,0,0,,BUT FOR YOU...
+Dialogue: 0,0:10:28.08,0:10:30.80,Default,,0,0,0,,&gt;&gt; AAH!
+Dialogue: 0,0:10:30.89,0:10:33.86,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:10:34.02,0:10:36.39,Default,,0,0,0,,&gt;&gt; WOW, LOOK AT THAT FORM!
+Dialogue: 0,0:10:36.48,0:10:37.47,Default,,0,0,0,,&gt;&gt; YEAH.
+Dialogue: 0,0:10:37.57,0:10:38.95,Default,,0,0,0,,WE WERE REALLY LUCKY TO HAVE HIM
+Dialogue: 0,0:10:39.04,0:10:40.45,Default,,0,0,0,,ON OUR TEAM.
+Dialogue: 0,0:10:40.54,0:10:41.60,Default,,0,0,0,,&gt;&gt; WERE?
+Dialogue: 0,0:10:41.69,0:10:43.07,Default,,0,0,0,,ISN'T HE COMING BACK?
+Dialogue: 0,0:10:43.17,0:10:44.93,Default,,0,0,0,,&gt;&gt; I DON'T THINK SO.
+Dialogue: 0,0:10:45.02,0:10:46.37,Default,,0,0,0,,SINCE IT LOOKS LIKE HE JUST LEFT
+Dialogue: 0,0:10:46.46,0:10:48.51,Default,,0,0,0,,THE EARTH'S ATMOSPHERE.
+Dialogue: 0,0:10:48.60,0:10:49.56,Default,,0,0,0,,&gt;&gt; SO, THEN, YOU'VE GOT ANOTHER
+Dialogue: 0,0:10:49.65,0:10:53.65,Default,,0,0,0,,OPENING FOR A BOY CHEERLEADER?
+Dialogue: 0,0:10:53.75,0:10:54.90,Default,,0,0,0,,HEY, WAIT, I'VE BEEN USING THIS
+Dialogue: 0,0:10:54.99,0:10:56.01,Default,,0,0,0,,NEW EXFOLIATING CREAM, AND IT'S
+Dialogue: 0,0:10:56.11,0:10:57.01,Default,,0,0,0,,REALLY DOING WONDERS FOR MY
+Dialogue: 0,0:10:57.10,0:11:01.00,Default,,0,0,0,,COMPLEXION.
+Dialogue: 0,0:11:01.10,0:11:03.21,Default,,0,0,0,,[WHISTLING]
+Dialogue: 0,0:11:03.30,0:11:05.06,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:05.16,0:11:06.63,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:06.73,0:11:08.17,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:08.26,0:11:09.67,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:09.76,0:11:10.72,Default,,0,0,0,,--www.ncicap.org--]
